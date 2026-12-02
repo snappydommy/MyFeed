@@ -1,0 +1,8 @@
+{
+  "topics": [
+    { "id": "world-politics", "name": "Politica internazionale", "hint": "diplomazia, elezioni, conflitti, organizzazioni internazionali" },
+    { "id": "world-football", "name": "Calcio internazionale", "hint": "campionati europei, Champions League, nazionali, calciomercato" },
+    { "id": "ai", "name": "Novità sull'AI", "hint": "modelli, ricerca, strumenti per sviluppatori" },
+    { "id": "beach-volley", "name": "Beach volley", "hint": "tornei internazionali, circuito mondiale, nazionali italiane" }
+  ]
+}
