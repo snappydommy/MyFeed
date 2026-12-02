@@ -1,0 +1,172 @@
+{
+  "generated_at": "2026-12-02T22:09:14Z",
+  "topics": [
+    {
+      "id": "world-politics",
+      "name": "Politica internazionale"
+    },
+    {
+      "id": "world-football",
+      "name": "Calcio internazionale"
+    },
+    {
+      "id": "ai",
+      "name": "Novità sull'AI"
+    },
+    {
+      "id": "beach-volley",
+      "name": "Beach volley"
+    }
+  ],
+  "articles": [
+    {
+      "id": "03f4dd524130d74b",
+      "topic_id": "world-politics",
+      "title": "Rubio alla NATO: \"Rischio reale che la guerra in Ucraina si estenda\"",
+      "summary": "Il segretario di Stato USA avverte i ministri degli Esteri alleati a Bruxelles mentre la Polonia chiede il via libera ad abbattere missili russi sopra i cieli ucraini.",
+      "body": "Il segretario di Stato americano Marco Rubio ha lanciato un monito ai colleghi NATO riuniti a Bruxelles il 2 dicembre: il conflitto tra Russia e Ucraina rischia di \"metastatizzare\" verso altri paesi, con un'escalation che secondo lui è cresciuta in modo allarmante nelle ultime settimane tra incursioni di droni e missili su territorio alleato e episodi di sabotaggio in diversi Stati europei.\n\nAl centro del vertice c'è la proposta polacca di abbattere missili e drone russi diretti verso l'Ucraina prima che possano sfiorare lo spazio aereo di un paese NATO. Rubio ha detto di non trovare nulla di controverso nell'idea che Varsavia possa intercettare ordigni che la minacciano direttamente, a patto che l'azione sia coordinata con Kyiv: \"Se qualcuno lancia un missile contro un paese, quel paese ha il diritto di abbatterlo\".\n\nLa proposta, tuttavia, non raccoglie consenso unanime. Il segretario generale della NATO Mark Rutte ha confermato che l'alleanza resta divisa: Polonia e Belgio spingono per risposte più nette, la Germania invoca fermezza ma senza passi che possano essere letti da Mosca come un ingresso diretto nel conflitto. Washington, pur aprendo al diritto di autodifesa polacco, continua a escludere un'azione collettiva dell'alleanza che rischierebbe uno scontro frontale con la Russia.\n\nSullo sfondo resta la pressione ucraina per nuovi sistemi di difesa aerea Patriot, mentre crescono i timori che gli attacchi reciproci contro infrastrutture energetiche possano allargare il raggio del conflitto oltre i confini ucraini.",
+      "sources": [
+        {
+          "title": "Rubio says not 'controversial' if Poland wants to shoot down Russian missiles over Ukraine",
+          "url": "https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine"
+        },
+        {
+          "title": "Rubio meets NATO ministers amid deepening divisions over Russia",
+          "url": "https://www.euronews.com/2026/12/02/rubio-meets-nato-ministers-amid-deepening-divisions-over-russia"
+        },
+        {
+          "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+          "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato/"
+        }
+      ],
+      "published_at": "2026-12-02T00:00:00Z",
+      "generated_at": "2026-12-02T22:09:14Z"
+    },
+    {
+      "id": "4510afd7fa4e2593",
+      "topic_id": "world-politics",
+      "title": "ONU: crimini di guerra da entrambe le parti nel conflitto Israele-Hezbollah",
+      "summary": "Un rapporto delle Nazioni Unite accerta violazioni gravi commesse sia da Israele che da Hezbollah in Libano, mentre l'Alto commissario Volker Turk chiede sanzioni condizionate al rispetto del diritto internazionale.",
+      "body": "L'Alto commissario ONU per i diritti umani Volker Turk ha chiesto il 2 dicembre alla comunità internazionale di condizionare il sostegno militare a Israele e Hezbollah al rispetto del diritto umanitario, dopo la pubblicazione di un rapporto delle Nazioni Unite che accerta crimini di guerra commessi da entrambe le parti nel conflitto in Libano, scoppiato nel marzo scorso e che ha causato oltre 4.000 morti.\n\nSecondo il documento, le forze israeliane hanno attuato sfollamenti forzati di massa nel sud del Libano e condotto attacchi con drone contro la popolazione civile, episodi che in alcuni casi potrebbero configurare crimini contro l'umanità. Hezbollah, dal lato opposto, viene accusato di aver deliberatamente colpito centri abitati israeliani con attacchi indiscriminati.\n\nTurk ha esortato gli Stati a \"usare il potere di cui dispongono\" per fermare ulteriori violazioni, invitandoli a tenere conto delle conclusioni del rapporto anche nella valutazione del futuro della missione di peacekeeping UNIFIL, presente nel sud del Libano dal 1978. Il Consiglio di sicurezza ha disposto il ritiro della missione entro la fine dell'anno, ma Beirut chiede una proroga del mandato vista l'instabilità persistente nella regione.\n\nIsraele ha respinto le accuse, ribadendo che le proprie forze operano nel rispetto del diritto internazionale. Il rapporto rischia comunque di complicare gli equilibri diplomatici attorno al cessate il fuoco in vigore e al futuro della presenza internazionale nel sud del paese.",
+      "sources": [
+        {
+          "title": "UN human rights chief tells states to act to curb violations by Israel and Hezbollah",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/un-human-rights-chief-tells-states-to-act-to-curb-violations-by-israel-and-hezbollah"
+        },
+        {
+          "title": "UN human rights chief tells Israel, Hezbollah to curb violations in Lebanon",
+          "url": "http://www.jpost.com/middle-east/article-916868"
+        }
+      ],
+      "published_at": "2026-12-02T00:00:00Z",
+      "generated_at": "2026-12-02T22:09:14Z"
+    },
+    {
+      "id": "81bada41647fd3a5",
+      "topic_id": "world-politics",
+      "title": "Spagna, Sánchez lascia la guida del PSOE dopo la vittoria di Feijóo",
+      "summary": "Il premier socialista si dimette da segretario del partito e rinuncia al seggio in Parlamento dopo la sconfitta elettorale che consegna la maggioranza assoluta a Popolari e Vox.",
+      "body": "Pedro Sánchez ha annunciato il 1° dicembre le proprie dimissioni da segretario generale del Partito socialista spagnolo (PSOE), rinunciando anche al mandato parlamentare e alla presidenza dell'Internazionale Socialista, due giorni dopo la sconfitta alle elezioni generali del 29 novembre.\n\nIl Partido Popular di Alberto Núñez Feijóo ha ottenuto il 32,5% dei voti, mentre il PSOE si è fermato al 28,9%. Decisiva è stata l'affermazione di Vox, il partito di estrema destra guidato da Santiago Abascal, che con il 16,1% dei consensi permette a popolari e sovranisti di raggiungere insieme la maggioranza assoluta al Congresso dei deputati.\n\nSpiegando la propria scelta, Sánchez ha parlato di \"coerenza\" e \"senso di responsabilità verso il paese\" e, ha aggiunto, verso il proprio partito. Il leader socialista resterà comunque premier a titolo interinale fino all'insediamento del nuovo governo: la prima seduta della nuova legislatura è fissata per il 23 dicembre, data a partire dalla quale re Felipe VI potrà avviare le consultazioni per la nomina del nuovo capo del governo.\n\nFeijóo si prepara ora a trattare formalmente un accordo di governo con Abascal, che se confermato segnerebbe il primo esecutivo con la destra radicale al suo interno dalla fine del franchismo. La svolta spagnola si inserisce in un più ampio arretramento delle forze progressiste in diversi paesi europei, in un contesto segnato da tensioni sociali, flussi migratori e dalla crisi di fiducia verso le élite di governo.",
+      "sources": [
+        {
+          "title": "Elezioni Spagna: vince il Partito popolare, Sanchez battuto",
+          "url": "https://www.tgcom24.mediaset.it/elezioni-estero/elezioni-spagna-2026/elezioni-spagna-30-novembre-2026-diretta_119600984-202602k.shtml"
+        },
+        {
+          "title": "Spagna: Sanchez lascia la guida del Psoe e il Parlamento, Pp e Vox scaldano i motori - Ansa.it",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/la-spagna-vira-a-destra-sanchez-si-dimette-da-segretario-del-psoe-e-da-deputato-saro_e41c1862-04f9-41a9-b40b-943413160914.html"
+        },
+        {
+          "title": "Elezioni in Spagna 2026, ascesa e caduta di Sanchez: il leader si dimette - LaPresse",
+          "url": "https://www.lapresse.it/esteri/2026/12/01/elezioni-spagna-2026-ascesa-e-caduta-di-sanchez-il-leader-dalle-mille-vite-politiche-si-dimette/"
+        }
+      ],
+      "published_at": "2026-12-01T00:00:00Z",
+      "generated_at": "2026-12-02T22:09:14Z"
+    },
+    {
+      "id": "306d3b146e1b28bf",
+      "topic_id": "world-football",
+      "title": "Newcastle travolge un Manchester United in crisi: Barnes firma la doppietta",
+      "summary": "I Magpies vincono 2-1 a St James' Park, affondando ulteriormente i Red Devils di Pochettino nella zona retrocessione.",
+      "body": "Il Manchester United continua a sprofondare in Premier League. Nella sfida di mercoledì 2 dicembre a St James' Park, il Newcastle ha vinto 2-1 grazie alla doppietta di Harvey Barnes, che ha sbloccato il risultato al 32' su assist di Malick Thiaw e ha chiuso i conti all'87', complice una difesa dei Red Devils tutt'altro che impeccabile.\n\nIl gol della bandiera per gli ospiti è arrivato all'88' con Luke Shaw, di testa su cross di Bryan Mbeumo, ma troppo tardi per cambiare l'esito della gara.\n\nIl risultato lascia la squadra di Mauricio Pochettino ferma a 8 punti, ancora incastrata nella zona retrocessione della Premier League. Un dato impietoso accompagna la sconfitta: lo United non riesce a mantenere la porta inviolata da 15 turni consecutivi di campionato e ha subito almeno due reti in otto gare di fila.\n\nPer il Newcastle, invece, la vittoria vale la risalita al 12° posto con 16 punti e certifica un momento di forma positivo per i bianconeri di Tyneside, sempre più lontani dalla zona pericolosa della classifica e con ambizioni di risalita ulteriore in un campionato che si sta rivelando particolarmente equilibrato nelle posizioni di metà classifica.",
+      "sources": [
+        {
+          "title": "Newcastle vs Manchester United live updates: Barnes completes brace to worsen Red Devils flight - NBC Sports",
+          "url": "https://www.nbcsports.com/soccer/live/newcastle-vs-manchester-united-live-updates-score-goals-highlights-stats-2026-december-2"
+        },
+        {
+          "title": "Newcastle vs Man United LIVE, Latest Score - VAVEL USA",
+          "url": "https://www.vavel.com/en-us/soccer/2026/12/02/1281754-newcastle-united-vs-manchester-united-live-score-premier-league.html"
+        }
+      ],
+      "published_at": "2026-12-02T00:00:00Z",
+      "generated_at": "2026-12-02T22:09:14Z"
+    },
+    {
+      "id": "096980af04a0a181",
+      "topic_id": "world-football",
+      "title": "Il Bayern Monaco punta Pio Esposito, l'Inter blinda l'attaccante: \"È incedibile\"",
+      "summary": "Il club bavarese valuta un'offerta da 60 milioni più bonus per sostituire l'infortunato Kane, ma i nerazzurri fissano il prezzo a 100 milioni.",
+      "body": "Il grave infortunio di Harry Kane, che terrà il centravanti inglese fuori per oltre tre mesi, ha spinto il Bayern Monaco a guardare in Serie A per trovare un sostituto immediato. Secondo quanto riportato da La Repubblica, il club bavarese avrebbe individuato in Francesco Pio Esposito il profilo ideale e sarebbe pronto a presentare un'offerta iniziale da 60 milioni di euro più bonus per gennaio.\n\nIl classe 2005 nerazzurro, cresciuto nel vivaio dell'Inter, sta vivendo una stagione di conferme: 7 gol in 17 presenze con il club e 10 reti in 15 partite con la nazionale italiana, numeri che hanno attirato l'attenzione di diversi top club europei.\n\nLa posizione dell'Inter, tuttavia, appare blindata. La dirigenza nerazzurra ha ribadito più volte l'incedibilità del giocatore, fissando una valutazione attorno ai 100 milioni di euro in caso di cessione, cifra ben distante dalla proposta bavarese. A rafforzare questa linea c'è anche il recente rinnovo di contratto di Esposito fino al 2032, con un ingaggio salito a circa 3 milioni di euro a stagione.\n\nNon tutte le fonti concordano sui dettagli della trattativa: alcuni giornalisti di mercato hanno smentito l'esistenza di un'offerta formale da 60 milioni o di contatti diretti tra i due club, parlando piuttosto di un interesse ancora esplorativo da parte tedesca. Nel frattempo, in casa Inter, Cristian Chivu può contare anche sul parziale recupero di Ange-Yoan Bonny per l'attacco.",
+      "sources": [
+        {
+          "title": "Repubblica - Il Bayern Monaco punta a Pio Esposito dell'Inter per sostituire l'infortunato Kane - Calciomercato.com",
+          "url": "https://www.calciomercato.com/notizie/repubblica-il-bayern-monaco-punta-a-pio-esposito-dell-inter-per-sostituire-l-infortunato-kane-pronta-un-offerta-da-60-milioni-di-euro-piu-bonus/blt08ee51c2ad88feac"
+        },
+        {
+          "title": "Inter: Bayern, altro che 60 milioni. Pio Esposito ne vale 100 ed è incedibile - Tuttosport",
+          "url": "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/02-152991788/inter_bayern_altro_che_60_milioni_pio_esposito_ne_vale_100_ed_incedibile"
+        },
+        {
+          "title": "Longari: Pio Esposito-Bayern, nessuna offerta da 60 milioni - FC Inter 1908",
+          "url": "https://www.fcinter1908.it/calciomercato/mercato-inter/longari-pio-esposito-bayern-60-milioni-posizione-inter/"
+        }
+      ],
+      "published_at": "2026-12-02T00:00:00Z",
+      "generated_at": "2026-12-02T22:09:14Z"
+    },
+    {
+      "id": "bf95d37de3983673",
+      "topic_id": "world-football",
+      "title": "Milan, Kaká in campo per Endrick: assalto da 70 milioni al Real Madrid",
+      "summary": "Il brasiliano avrebbe aperto al trasferimento in rossonero, ma restano da superare le resistenze di Mourinho e dell'agenzia Roc Nation.",
+      "body": "Il calciomercato di gennaio del Milan ruota sempre di più attorno al nome di Endrick. Secondo quanto riportato da diverse fonti giornalistiche, il giovane attaccante brasiliano del Real Madrid avrebbe manifestato disponibilità a trasferirsi in rossonero già nella finestra invernale, spinto dalla scarsa continuità trovata nelle Merengues: il classe 2006, nonostante la maglia numero 9, è rimasto fuori dalle ultime sei partite dei blancos.\n\nIl Milan sarebbe pronto a investire una cifra compresa tra 60 e 70 milioni di euro, eventualmente corredata da una clausola di riacquisto per convincere il Real Madrid a cedere il giocatore a metà stagione. A lavorare sul fronte diplomatico ci sarebbe anche Kaká, ex bandiera rossonera, che secondo l'esperto di mercato Matteo Moretto avrebbe contattato personalmente Endrick per illustrargli i vantaggi di un trasferimento a Milano.\n\nDue gli ostacoli principali alla trattativa: da un lato la resistenza di José Mourinho, che non vorrebbe privarsi del giocatore a gennaio nonostante il minutaggio limitato concesso fino ad ora; dall'altro la necessità di trovare un'intesa economica con Roc Nation, l'agenzia che cura gli interessi del calciatore, sulle condizioni contrattuali personali.\n\nLa dirigenza rossonera, guidata dal nuovo asse Cardinale-Krösche-Amorim, considera Endrick il primo obiettivo offensivo del mercato invernale, parallelamente all'interesse per il terzino del Tottenham Destiny Udogie.",
+      "sources": [
+        {
+          "title": "Report: Endrick says yes to Milan but two obstacles still remain - Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/report-endrick-says-yes-milan-141100170.html"
+        },
+        {
+          "title": "Endrick-Milan, linea calda. Kakà \"contro\" Mourinho - Tuttosport",
+          "url": "https://www.tuttosport.com/news/calcio/serie-a/milan/2026/12/02-152985267/endrick-milan_linea_calda_kak_contro_mourinho"
+        },
+        {
+          "title": "Milan Prepare €70 Million Move for Real Madrid's Endrick - beIN Sports",
+          "url": "https://www.beinsports.com/en-us/soccer/serie-a/articles/milan-prepare-a-big-money-move-for-endrick-2026-12-02"
+        }
+      ],
+      "published_at": "2026-12-02T00:00:00Z",
+      "generated_at": "2026-12-02T22:09:14Z"
+    },
+    {
+      "id": "25449f29b09b115f",
+      "topic_id": "beach-volley",
+      "title": "Beach volley, svelato il calendario internazionale 2027: l'Italia ospiterà per la prima volta un torneo Challenge",
+      "summary": "Volleyball World ufficializza la nuova struttura del circuito mondiale con Beach World Series, Elite16/Beach Elite e Challenge, e l'Italia debutta come sede di una tappa Challenge nel giugno 2027.",
+      "body": "Volleyball World ha reso noto il calendario provvisorio del circuito internazionale di beach volley per il 2027, introducendo una nuova categoria al vertice della piramide competitiva: la Beach World Series. Quattro le tappe previste per questo massimo livello, con montepremi e punti ranking superiori a quelli degli Elite16: Dubai (20-24 gennaio), Stati Uniti (14-18 aprile), Canada (21-25 giugno) e Spagna (15-19 settembre).\n\nSubito sotto, il nuovo Beach Elite conterà sette tappe tra Brasile ed Europa: si parte da Itapema il 9 dicembre 2026, per poi tornare in Brasile a João Pessoa e Saquarema nella primavera 2027, prima di due appuntamenti europei a fine maggio e inizio giugno, con sedi ancora da confermare, e della tradizionale tappa di Amburgo, in Germania, ad agosto. Ogni torneo Beach Elite metterà in palio 500.000 dollari di montepremi complessivo e 600 punti ranking per le coppie vincitrici, con tabelloni fino a 40 squadre per genere.\n\nLa notizia più rilevante per il movimento italiano riguarda invece la categoria Challenge: per la prima volta nella storia, l'Italia ospiterà una tappa di questo livello del Beach Pro Tour, in programma a giugno 2027, con la sede ancora da definire. Fino a oggi il territorio nazionale aveva accolto soltanto tornei della categoria Futures, il gradino più basso del circuito professionistico.",
+      "sources": [
+        {
+          "title": "Beach Volley, disponibile il calendario provvisorio internazionale 2027: l'Italia ospiterà un torneo Challenge - Volley News",
+          "url": "https://www.volleynews.it/beach-volley-disponibile-il-calendario-provvisorio-internazionale-2027-litalia-ospitera-un-torneo-challenge/"
+        },
+        {
+          "title": "Ufficializzato il calendario del Beach Elite di beach volley: sette tappe dal Brasile all'Europa - Volleyball World",
+          "url": "https://it.volleyballworld.com/news/ufficializzato-il-calendario-del-beach-elite-di-beach-volley-sette-tappe-dal-brasile-all-europa"
+        }
+      ],
+      "published_at": "2026-12-02T00:00:00Z",
+      "generated_at": "2026-12-02T22:09:14Z"
+    }
+  ]
+}
