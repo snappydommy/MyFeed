@@ -17,7 +17,7 @@ class Config:
 
     # --- Content limits ---
     min_articles_per_topic: int = 1
-    max_articles_per_topic: int = 3
+    max_articles_per_topic: int = 2
     news_window_hours: int = 48          # only news newer than this
     dedup_window_days: int = 7           # titles passed to Claude as "do not repeat"
     min_words: int = 150
@@ -30,8 +30,8 @@ class Config:
     # --- Claude CLI ---
     claude_bin: str = "claude"
     claude_model: str | None = "sonnet"  # alias; None = CLI default
-    claude_effort: str | None = None     # low | medium | high | xhigh | max
-    claude_timeout_s: int = 600          # per call
+    claude_effort: str | None = "low"    # low | medium | high | xhigh | max
+    claude_timeout_s: int = 180          # per call
     claude_max_budget_usd: float = 1.0   # per call; hard cap on spending
     claude_tools: str = "WebSearch,WebFetch"
 

@@ -4,9 +4,10 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d3a951ab-3499-4551-9074-6809c208d136" name="Changes" comment="Initial Commit">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.MD" beforeDir="false" />
+    <list default="true" id="d3a951ab-3499-4551-9074-6809c208d136" name="Changes" comment="Script python per agent call">
+      <change beforePath="$PROJECT_DIR$/.github/workflows/generate.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/generate.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/generator/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/generator/config.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -146,7 +147,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial Commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="Initial Commit" />
+    <MESSAGE value="Script python per agent call" />
+    <option name="LAST_COMMIT_MESSAGE" value="Script python per agent call" />
   </component>
   <component name="play_dynamic_filters_status">
     <option name="appIdToCheckInfo">

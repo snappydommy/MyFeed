@@ -57,6 +57,8 @@ Ogni topic è una chiamata di circa 1 minuto.
    repo deve essere pubblico (gli articoli sono riassunti con link alle fonti).
 2. **Genera il token** sulla tua macchina: `claude setup-token`. Copia il token
    mostrato (inizia con `sk-ant-oat...`). Trattalo come una password: non committarlo.
+   Il token va a capo su più righe nel terminale: incollalo nel secret **su una riga sola**, senza spazi né a-capo
+   (il workflow rimuove comunque gli spazi, ma meglio evitarli).
 3. **Salvalo come secret**: GitHub → repo → *Settings* → *Secrets and variables* →
    *Actions* → *New repository secret*, nome `CLAUDE_CODE_OAUTH_TOKEN`.
    Non aggiungere mai una `ANTHROPIC_API_KEY`: farebbe pagare a consumo.
